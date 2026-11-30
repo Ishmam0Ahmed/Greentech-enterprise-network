@@ -1,0 +1,10 @@
+# Keep binary project files byte-exact
+*.pkt  binary
+*.pka  binary
+*.docx binary
+*.pdf  binary
+*.png  binary
+
+# Normalise text files
+*.md   text eol=lf
+*.cfg  text eol=lf
